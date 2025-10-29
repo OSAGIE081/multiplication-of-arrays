@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multiply Array Values</title>
+  <link rel="stylesheet" href="./bootstrap.min.css">
+  <form id="multiply">
+    <div class="mt-4, mb-3">
+      <label>num 1:</label>
+      <input type="text" id="num1">
+    </div>
+    <div class="mt-4, mb-3">
+      <label>num 2</label>
+      <input type="text" id="num2">
+    </div>
+    <div class="mt-4, mb-3">
+      <label>num 3</label>
+      <input type="text" id="num3">
+    </div>
+    <div class="mt-5, mb-">
+      <button type="button" onclick="handlemultiply()">Multiply
+
+      </button>
+    </div>
+  
+  </form>
+</head>
+<body>
+
+  <script>
+   
+    function multiplyArray(arr) {
+      let result = 1; 
+
+      for (let i = 0; i < arr.length; i++) {
+        result *= arr[i]; 
+      }
+
+      return result; 
+    }
+
+    function handlemultiply() {
+      let n1 = Number(document.getElementById("num1").value);
+      let n2 = Number(document.getElementById("num2").value);
+      let n3 = Number(document.getElementById("num3").value);
+
+      let numbers = [n1, n2, n3];
+    let answer = multiplyArray(numbers);
+
+    alert("The product is: " + answer);
+
+
+    }
+    
+    
+   
+    
+  </script>
+
+</body>
+</html>
